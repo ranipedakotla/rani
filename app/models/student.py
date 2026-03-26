@@ -9,3 +9,4 @@ class Student(Base):
     department = Column(String(100))
     phone = Column(String(15))
     email = Column(String(100), unique=True)
+    address = Column(String(100))
